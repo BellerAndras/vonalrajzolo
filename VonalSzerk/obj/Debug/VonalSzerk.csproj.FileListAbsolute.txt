@@ -1,0 +1,21 @@
+C:\Users\belle\source\repos\VonalSzerk\VonalSzerk\bin\Debug\VonalSzerk.exe.config
+C:\Users\belle\source\repos\VonalSzerk\VonalSzerk\bin\Debug\VonalSzerk.exe
+C:\Users\belle\source\repos\VonalSzerk\VonalSzerk\bin\Debug\VonalSzerk.pdb
+C:\Users\belle\source\repos\VonalSzerk\VonalSzerk\obj\Debug\VonalSzerk.csproj.AssemblyReference.cache
+C:\Users\belle\source\repos\VonalSzerk\VonalSzerk\obj\Debug\VonalSzerk.Form1.resources
+C:\Users\belle\source\repos\VonalSzerk\VonalSzerk\obj\Debug\VonalSzerk.Properties.Resources.resources
+C:\Users\belle\source\repos\VonalSzerk\VonalSzerk\obj\Debug\VonalSzerk.csproj.GenerateResource.cache
+C:\Users\belle\source\repos\VonalSzerk\VonalSzerk\obj\Debug\VonalSzerk.csproj.CoreCompileInputs.cache
+C:\Users\belle\source\repos\VonalSzerk\VonalSzerk\obj\Debug\VonalSzerk.exe
+C:\Users\belle\source\repos\VonalSzerk\VonalSzerk\obj\Debug\VonalSzerk.pdb
+D:\Prog mappák\programok\VonalSzerk\VonalSzerk\bin\Debug\VonalSzerk.exe.config
+D:\Prog mappák\programok\VonalSzerk\VonalSzerk\bin\Debug\VonalSzerk.exe
+D:\Prog mappák\programok\VonalSzerk\VonalSzerk\bin\Debug\VonalSzerk.pdb
+D:\Prog mappák\programok\VonalSzerk\VonalSzerk\obj\Debug\VonalSzerk.csproj.AssemblyReference.cache
+D:\Prog mappák\programok\VonalSzerk\VonalSzerk\obj\Debug\VonalSzerk.exe.config
+D:\Prog mappák\programok\VonalSzerk\VonalSzerk\obj\Debug\VonalSzerk.Form1.resources
+D:\Prog mappák\programok\VonalSzerk\VonalSzerk\obj\Debug\VonalSzerk.Properties.Resources.resources
+D:\Prog mappák\programok\VonalSzerk\VonalSzerk\obj\Debug\VonalSzerk.csproj.GenerateResource.cache
+D:\Prog mappák\programok\VonalSzerk\VonalSzerk\obj\Debug\VonalSzerk.csproj.CoreCompileInputs.cache
+D:\Prog mappák\programok\VonalSzerk\VonalSzerk\obj\Debug\VonalSzerk.exe
+D:\Prog mappák\programok\VonalSzerk\VonalSzerk\obj\Debug\VonalSzerk.pdb
